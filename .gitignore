@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+kaggle.json
+
+# Données : trop lourdes pour GitHub, on les reconstruit avec deepscan.data
+data/raw/*
+!data/raw/test.jpg
+data/processed/
+*.zip
+*.tar.gz
