@@ -7,3 +7,7 @@ class MediaState(TypedDict):
     status: Optional[str]
     result: Optional[str]
     metadata_result: Optional[dict]
+    noise_result: Optional[dict]
+    ela_result: Optional[dict]
+    frequency_result: Optional[dict]
+    supervisor_result: Optional[dict]

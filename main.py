@@ -10,9 +10,14 @@ def main():
         "media_type": None,
         "status": None,
         "result": None,
-        "metadata_result": None
+        "metadata_result": None,
+        "noise_result": None,
+        "ela_result": None,
+        "frequency_result": None,
+        "supervisor_result": None
     }
 
+    # Exécution du workflow LangGraph
     result = deep_scan_graph.invoke(initial_state)
 
     print("\n========== DEEPSCAN ==========")
@@ -22,18 +27,48 @@ def main():
     print("Statut :", result["status"])
     print("Résultat :", result["result"])
 
+    # Résultat Metadata
     print("\n========== METADATA ANALYSIS ==========")
+
+    print(json.dumps(
+        result["metadata_result"],
+        indent=4,
+        ensure_ascii=False
+    ))
+
+    # Résultat Noise
+    print("\n========== NOISE ANALYSIS ==========")
+
+    print(json.dumps(
+        result["noise_result"],
+        indent=4,
+        ensure_ascii=False
+    ))
+
+    print("\n=======================================")
+    print("\n========== ELA ANALYSIS ==========")
+
+    print(json.dumps(
+        result["ela_result"],
+        indent=4,
+        ensure_ascii=False
+    ))
+    print("\n========== FREQUENCY ANALYSIS ==========")
+
+    print(json.dumps(
+        result["frequency_result"],
+        indent=4,
+        ensure_ascii=False
+    ))
+    print("\n========== SUPERVISOR (GROQ) ==========")
 
     print(
         json.dumps(
-            result["metadata_result"],
+            result["supervisor_result"],
             indent=4,
             ensure_ascii=False
         )
     )
-
-    print("\n=======================================")
-
 
 if __name__ == "__main__":
     main()
