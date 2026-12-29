@@ -10,4 +10,7 @@ class MediaState(TypedDict):
     noise_result: Optional[dict]
     ela_result: Optional[dict]
     frequency_result: Optional[dict]
+    statistical_result: Optional[dict]
+    bitplanes_result: Optional[dict]
+    classifier_result: Optional[dict]
     supervisor_result: Optional[dict]

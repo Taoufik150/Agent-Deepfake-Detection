@@ -15,3 +15,7 @@ data/raw/*
 data/processed/
 *.zip
 *.tar.gz
+
+# Modèles entraînés (sur le Drive, trop lourds pour GitHub)
+models/
+*.pt

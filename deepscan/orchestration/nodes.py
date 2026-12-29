@@ -6,6 +6,9 @@ from deepscan.agents.metadata_agent import metadata_agent
 from deepscan.agents.noise_agent import noise_agent
 from deepscan.agents.ela_agent import ela_agent
 from deepscan.agents.frequency_agent import frequency_agent
+from deepscan.agents.statistical_agent import statistical_agent
+from deepscan.agents.bitplanes_agent import bitplanes_agent
+from deepscan.agents.classifier_agent import classifier_agent
 
 
 def reception_node(state: MediaState):
@@ -48,5 +51,19 @@ def ela_node(state: MediaState):
 
 def frequency_node(state: MediaState):
     return frequency_agent(state)
+
+
+def statistical_node(state: MediaState):
+    return statistical_agent(state)
+
+
+def bitplanes_node(state: MediaState):
+    return bitplanes_agent(state)
+
+
+def classifier_node(state: MediaState):
+    return classifier_agent(state)
+
+
 def supervisor_node(state: MediaState):
     return supervisor_agent(state)

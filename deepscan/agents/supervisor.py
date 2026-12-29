@@ -15,6 +15,9 @@ def supervisor_agent(state: dict) -> dict:
         "noise": state.get("noise_result"),
         "ela": state.get("ela_result"),
         "frequency": state.get("frequency_result"),
+        "statistical": state.get("statistical_result"),
+        "bitplanes": state.get("bitplanes_result"),
+        "classifier": state.get("classifier_result"),
     }
 
     # 2. Identifier les analyses disponibles
@@ -64,6 +67,9 @@ Tu reçois les résultats de plusieurs agents :
 - Noise
 - ELA
 - Frequency
+- Statistical (statistiques des pixels)
+- Bitplanes (plans de bits)
+- Classifier (probabilité donnée par un réseau de neurones)
 
 TON RÔLE :
 Interpréter les résultats disponibles et identifier
