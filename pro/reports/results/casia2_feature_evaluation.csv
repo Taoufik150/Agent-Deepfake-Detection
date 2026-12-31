@@ -1,0 +1,11 @@
+metric,AUC,p_value,Cohens_d
+noise_result.noise_mean,0.77,0.003639,1.082
+noise_result.noise_std,0.735,0.011433,0.9092
+noise_result.noise_energy,0.75,0.007113,0.9977
+ela_result.ela_mean,0.97,0.0,3.0864
+ela_result.ela_std,0.98,0.0,3.3681
+ela_result.ela_max,0.9963,0.0,3.2938
+ela_result.changed_pixels_percent,0.965,1e-06,3.952
+frequency_result.high_frequency_ratio,0.565,0.490334,0.0453
+frequency_result.spectrum_mean,0.795,0.001481,1.1654
+frequency_result.spectrum_std,0.7225,0.016669,-0.8171

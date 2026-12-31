@@ -1,0 +1,3322 @@
+[
+    {
+        "image": "Au_ani_00001.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00001.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00001.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00001.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 16001,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00001.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 3.5045878092447915,
+                        "noise_std": 9.42085893741505,
+                        "noise_max": 116,
+                        "noise_energy": 101.03472137451172,
+                        "evidence_path": "preuves/noise/Au_ani_00001_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00001.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.7526719570159912,
+                        "ela_std": 1.1231416463851929,
+                        "ela_max": 15,
+                        "changed_pixels_percent": 59.236653645833336,
+                        "evidence_path": "preuves/ela/Au_ani_00001_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00001.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.797603162029675,
+                        "spectrum_std": 1.0268685088920197,
+                        "spectrum_max": 16.541940151822477,
+                        "total_frequency_energy": 269751676600319.94,
+                        "low_frequency_ratio": 0.9846552895500505,
+                        "high_frequency_ratio": 0.015344710449949724,
+                        "evidence_path": "preuves/frequency/Au_ani_00001_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00002.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00002.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00002.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00002.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 30139,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00002.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 7.973785400390625,
+                        "noise_std": 8.649321651122996,
+                        "noise_max": 91,
+                        "noise_energy": 138.3920135498047,
+                        "evidence_path": "preuves/noise/Au_ani_00002_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00002.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.4660067558288574,
+                        "ela_std": 1.4325250387191772,
+                        "ela_max": 14,
+                        "changed_pixels_percent": 85.23356119791666,
+                        "evidence_path": "preuves/ela/Au_ani_00002_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00002.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.9630066687039625,
+                        "spectrum_std": 0.9714592600833912,
+                        "spectrum_max": 15.712293486052895,
+                        "total_frequency_energy": 58382189494271.99,
+                        "low_frequency_ratio": 0.9241388116542091,
+                        "high_frequency_ratio": 0.07586118834579128,
+                        "evidence_path": "preuves/frequency/Au_ani_00002_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00003.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00003.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00003.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00003.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 39569,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00003.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 7.421091715494792,
+                        "noise_std": 8.564590627125188,
+                        "noise_max": 95,
+                        "noise_energy": 128.42481994628906,
+                        "evidence_path": "preuves/noise/Au_ani_00003_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00003.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0416327565908432,
+                        "ela_std": 0.2441733032464981,
+                        "ela_max": 4,
+                        "changed_pixels_percent": 5.488077799479166,
+                        "evidence_path": "preuves/ela/Au_ani_00003_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00003.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.019653196973257,
+                        "spectrum_std": 0.9624681367718225,
+                        "spectrum_max": 15.793873099647524,
+                        "total_frequency_energy": 80650972102656.0,
+                        "low_frequency_ratio": 0.9202147628215972,
+                        "high_frequency_ratio": 0.07978523717840275,
+                        "evidence_path": "preuves/frequency/Au_ani_00003_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00004.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00004.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00004.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00004.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 31384,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00004.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.382975260416667,
+                        "noise_std": 8.448954023459578,
+                        "noise_max": 102,
+                        "noise_energy": 100.36124420166016,
+                        "evidence_path": "preuves/noise/Au_ani_00004_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00004.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.1587693989276886,
+                        "ela_std": 0.5249348282814026,
+                        "ela_max": 11,
+                        "changed_pixels_percent": 17.461140950520836,
+                        "evidence_path": "preuves/ela/Au_ani_00004_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00004.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.798309971779079,
+                        "spectrum_std": 1.072635255783667,
+                        "spectrum_max": 15.784869759252748,
+                        "total_frequency_energy": 68326801539072.01,
+                        "low_frequency_ratio": 0.9137928711539991,
+                        "high_frequency_ratio": 0.08620712884600086,
+                        "evidence_path": "preuves/frequency/Au_ani_00004_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00005.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00005.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00005.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00005.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 12674,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00005.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 1.3663126627604167,
+                        "noise_std": 5.172900712791948,
+                        "noise_max": 94,
+                        "noise_energy": 28.62571144104004,
+                        "evidence_path": "preuves/noise/Au_ani_00005_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00005.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0669182687997818,
+                        "ela_std": 0.3458857238292694,
+                        "ela_max": 10,
+                        "changed_pixels_percent": 7.300821940104167,
+                        "evidence_path": "preuves/ela/Au_ani_00005_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00005.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 6.942644754031302,
+                        "spectrum_std": 1.1488334027224056,
+                        "spectrum_max": 15.647458701207484,
+                        "total_frequency_energy": 47274223730688.01,
+                        "low_frequency_ratio": 0.9527651183951413,
+                        "high_frequency_ratio": 0.047234881604858094,
+                        "evidence_path": "preuves/frequency/Au_ani_00005_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00006.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00006.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00006.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00006.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 42585,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00006.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 8.757222493489584,
+                        "noise_std": 9.29909805355747,
+                        "noise_max": 104,
+                        "noise_energy": 163.16217041015625,
+                        "evidence_path": "preuves/noise/Au_ani_00006_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00006.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0610283762216568,
+                        "ela_std": 0.3067041337490082,
+                        "ela_max": 6,
+                        "changed_pixels_percent": 7.8704833984375,
+                        "evidence_path": "preuves/ela/Au_ani_00006_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00006.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.079689905741304,
+                        "spectrum_std": 0.984145088978795,
+                        "spectrum_max": 15.829940266512088,
+                        "total_frequency_energy": 79243318198272.0,
+                        "low_frequency_ratio": 0.9212966522634426,
+                        "high_frequency_ratio": 0.07870334773655759,
+                        "evidence_path": "preuves/frequency/Au_ani_00006_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00007.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00007.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00007.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00007.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 25313,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00007.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 3.426910400390625,
+                        "noise_std": 6.089746323676465,
+                        "noise_max": 125,
+                        "noise_energy": 48.8287239074707,
+                        "evidence_path": "preuves/noise/Au_ani_00007_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00007.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0107557512819767,
+                        "ela_std": 0.12264329195022583,
+                        "ela_max": 3,
+                        "changed_pixels_percent": 1.3926188151041665,
+                        "evidence_path": "preuves/ela/Au_ani_00007_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00007.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.479248669893013,
+                        "spectrum_std": 1.0898395607935916,
+                        "spectrum_max": 15.779347907333666,
+                        "total_frequency_energy": 87133386670080.02,
+                        "low_frequency_ratio": 0.9494590270485799,
+                        "high_frequency_ratio": 0.05054097295141992,
+                        "evidence_path": "preuves/frequency/Au_ani_00007_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00008.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00008.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00008.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00008.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 27760,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00008.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 4.027506510416667,
+                        "noise_std": 6.12078141020999,
+                        "noise_max": 111,
+                        "noise_energy": 53.68477249145508,
+                        "evidence_path": "preuves/noise/Au_ani_00008_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00008.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0048997667618095875,
+                        "ela_std": 0.08486387133598328,
+                        "ela_max": 4,
+                        "changed_pixels_percent": 0.5289713541666667,
+                        "evidence_path": "preuves/ela/Au_ani_00008_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00008.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.517096233535741,
+                        "spectrum_std": 1.0585894213286202,
+                        "spectrum_max": 15.93738399757417,
+                        "total_frequency_energy": 87162178732032.02,
+                        "low_frequency_ratio": 0.9551078084712464,
+                        "high_frequency_ratio": 0.044892191528753525,
+                        "evidence_path": "preuves/frequency/Au_ani_00008_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00009.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00009.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00009.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00009.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 20191,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00009.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 2.242034912109375,
+                        "noise_std": 5.598440137723111,
+                        "noise_max": 85,
+                        "noise_energy": 36.3692512512207,
+                        "evidence_path": "preuves/noise/Au_ani_00009_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00009.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.01984659768640995,
+                        "ela_std": 0.18322712182998657,
+                        "ela_max": 5,
+                        "changed_pixels_percent": 2.23388671875,
+                        "evidence_path": "preuves/ela/Au_ani_00009_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00009.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.343727145771665,
+                        "spectrum_std": 1.0801501521905856,
+                        "spectrum_max": 15.97849559547877,
+                        "total_frequency_energy": 112297768353792.02,
+                        "low_frequency_ratio": 0.9672647141075628,
+                        "high_frequency_ratio": 0.03273528589243713,
+                        "evidence_path": "preuves/frequency/Au_ani_00009_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00010.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00010.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00010.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00010.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 12374,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00010.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 0.9232279459635416,
+                        "noise_std": 4.092536697621719,
+                        "noise_max": 134,
+                        "noise_energy": 17.601205825805664,
+                        "evidence_path": "preuves/noise/Au_ani_00010_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00010.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0022447374649345875,
+                        "ela_std": 0.05586875230073929,
+                        "ela_max": 3,
+                        "changed_pixels_percent": 0.24617513020833334,
+                        "evidence_path": "preuves/ela/Au_ani_00010_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00010.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 6.921347593226872,
+                        "spectrum_std": 1.0414278726044077,
+                        "spectrum_max": 15.50056861293166,
+                        "total_frequency_energy": 36223354109952.0,
+                        "low_frequency_ratio": 0.9672483013347419,
+                        "high_frequency_ratio": 0.032751698665258046,
+                        "evidence_path": "preuves/frequency/Au_ani_00010_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00011.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00011.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00011.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00011.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 30958,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00011.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.3482666015625,
+                        "noise_std": 8.365136707313791,
+                        "noise_max": 118,
+                        "noise_energy": 98.5794677734375,
+                        "evidence_path": "preuves/noise/Au_ani_00011_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00011.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.1883748322725296,
+                        "ela_std": 0.5724104642868042,
+                        "ela_max": 8,
+                        "changed_pixels_percent": 19.124348958333336,
+                        "evidence_path": "preuves/ela/Au_ani_00011_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00011.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.881134605773776,
+                        "spectrum_std": 0.9570051656444803,
+                        "spectrum_max": 15.578573183357879,
+                        "total_frequency_energy": 50932475068416.0,
+                        "low_frequency_ratio": 0.9192411374339472,
+                        "high_frequency_ratio": 0.08075886256605291,
+                        "evidence_path": "preuves/frequency/Au_ani_00011_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00012.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00012.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00012.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00012.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 27548,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00012.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 4.549082438151042,
+                        "noise_std": 7.336426407843443,
+                        "noise_max": 83,
+                        "noise_energy": 74.51730346679688,
+                        "evidence_path": "preuves/noise/Au_ani_00012_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00012.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.00768364779651165,
+                        "ela_std": 0.10200539976358414,
+                        "ela_max": 3,
+                        "changed_pixels_percent": 1.0040283203125,
+                        "evidence_path": "preuves/ela/Au_ani_00012_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00012.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.610357039740658,
+                        "spectrum_std": 1.085536602295474,
+                        "spectrum_max": 15.931481936018262,
+                        "total_frequency_energy": 85572079878144.02,
+                        "low_frequency_ratio": 0.934055988950584,
+                        "high_frequency_ratio": 0.06594401104941605,
+                        "evidence_path": "preuves/frequency/Au_ani_00012_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00013.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00013.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00013.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00013.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 33429,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00013.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.38397216796875,
+                        "noise_std": 6.465566807616841,
+                        "noise_max": 105,
+                        "noise_energy": 70.79071044921875,
+                        "evidence_path": "preuves/noise/Au_ani_00013_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00013.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0025533039588481188,
+                        "ela_std": 0.05750072002410889,
+                        "ela_max": 2,
+                        "changed_pixels_percent": 0.31941731770833337,
+                        "evidence_path": "preuves/ela/Au_ani_00013_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00013.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.655609634496986,
+                        "spectrum_std": 1.0401129612120374,
+                        "spectrum_max": 16.283635428097917,
+                        "total_frequency_energy": 166846286462976.0,
+                        "low_frequency_ratio": 0.9736749892626111,
+                        "high_frequency_ratio": 0.026325010737388854,
+                        "evidence_path": "preuves/frequency/Au_ani_00013_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00014.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00014.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00014.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00014.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 36155,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00014.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 8.255045572916666,
+                        "noise_std": 13.093391649253284,
+                        "noise_max": 141,
+                        "noise_energy": 239.5826873779297,
+                        "evidence_path": "preuves/noise/Au_ani_00014_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00014.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.073516845703125,
+                        "ela_std": 0.3456440567970276,
+                        "ela_max": 6,
+                        "changed_pixels_percent": 9.549967447916668,
+                        "evidence_path": "preuves/ela/Au_ani_00014_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00014.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.262070291260029,
+                        "spectrum_std": 0.973307091456945,
+                        "spectrum_max": 15.857184160703161,
+                        "total_frequency_energy": 76330321182720.0,
+                        "low_frequency_ratio": 0.8977005950559167,
+                        "high_frequency_ratio": 0.1022994049440834,
+                        "evidence_path": "preuves/frequency/Au_ani_00014_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00015.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00015.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00015.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00015.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 23945,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00015.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 3.5872090657552085,
+                        "noise_std": 9.010335205187411,
+                        "noise_max": 113,
+                        "noise_energy": 94.05420684814453,
+                        "evidence_path": "preuves/noise/Au_ani_00015_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00015.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0532972551882267,
+                        "ela_std": 0.31258827447891235,
+                        "ela_max": 7,
+                        "changed_pixels_percent": 6.672159830729167,
+                        "evidence_path": "preuves/ela/Au_ani_00015_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00015.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.89079583907493,
+                        "spectrum_std": 0.9389908802129723,
+                        "spectrum_max": 15.785491523547392,
+                        "total_frequency_energy": 67708268543999.99,
+                        "low_frequency_ratio": 0.9421379207987693,
+                        "high_frequency_ratio": 0.057862079201230925,
+                        "evidence_path": "preuves/frequency/Au_ani_00015_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00016.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00016.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00016.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00016.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 31085,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00016.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 4.89227294921875,
+                        "noise_std": 7.215053596346667,
+                        "noise_max": 91,
+                        "noise_energy": 75.9913330078125,
+                        "evidence_path": "preuves/noise/Au_ani_00016_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00016.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0247633196413517,
+                        "ela_std": 0.19339469075202942,
+                        "ela_max": 4,
+                        "changed_pixels_percent": 3.3111572265625,
+                        "evidence_path": "preuves/ela/Au_ani_00016_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00016.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.703503027481379,
+                        "spectrum_std": 1.028942534115121,
+                        "spectrum_max": 15.809894494616616,
+                        "total_frequency_energy": 74057113141248.0,
+                        "low_frequency_ratio": 0.9357386452511918,
+                        "high_frequency_ratio": 0.0642613547488082,
+                        "evidence_path": "preuves/frequency/Au_ani_00016_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00017.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00017.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00017.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00017.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 13616,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00017.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 1.0049336751302083,
+                        "noise_std": 3.288924258475761,
+                        "noise_max": 83,
+                        "noise_energy": 11.82691478729248,
+                        "evidence_path": "preuves/noise/Au_ani_00017_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00017.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.02343071810901165,
+                        "ela_std": 0.19541746377944946,
+                        "ela_max": 5,
+                        "changed_pixels_percent": 2.888997395833333,
+                        "evidence_path": "preuves/ela/Au_ani_00017_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00017.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 6.644353764336986,
+                        "spectrum_std": 1.06667392572273,
+                        "spectrum_max": 15.820349639866917,
+                        "total_frequency_energy": 58370274557951.99,
+                        "low_frequency_ratio": 0.985629159090861,
+                        "high_frequency_ratio": 0.01437084090913916,
+                        "evidence_path": "preuves/frequency/Au_ani_00017_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00018.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00018.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00018.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00018.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 43904,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00018.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 9.846638997395834,
+                        "noise_std": 9.230008314314095,
+                        "noise_max": 121,
+                        "noise_energy": 182.14935302734375,
+                        "evidence_path": "preuves/noise/Au_ani_00018_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00018.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.115234375,
+                        "ela_std": 0.43517592549324036,
+                        "ela_max": 6,
+                        "changed_pixels_percent": 14.616902669270834,
+                        "evidence_path": "preuves/ela/Au_ani_00018_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00018.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.1110356869287,
+                        "spectrum_std": 0.941609025254401,
+                        "spectrum_max": 16.119261371242334,
+                        "total_frequency_energy": 135289055182847.98,
+                        "low_frequency_ratio": 0.9477773589106498,
+                        "high_frequency_ratio": 0.0522226410893502,
+                        "evidence_path": "preuves/frequency/Au_ani_00018_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00019.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00019.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00019.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00019.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 30693,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00019.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.467519124348958,
+                        "noise_std": 8.761966501413001,
+                        "noise_max": 105,
+                        "noise_energy": 106.66582489013672,
+                        "evidence_path": "preuves/noise/Au_ani_00019_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00019.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.0701226145029068,
+                        "ela_std": 0.3254680335521698,
+                        "ela_max": 5,
+                        "changed_pixels_percent": 8.415730794270832,
+                        "evidence_path": "preuves/ela/Au_ani_00019_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00019.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.925185537758133,
+                        "spectrum_std": 0.9832272470050778,
+                        "spectrum_max": 16.026947438141303,
+                        "total_frequency_energy": 113187716038656.02,
+                        "low_frequency_ratio": 0.950511963112357,
+                        "high_frequency_ratio": 0.0494880368876433,
+                        "evidence_path": "preuves/frequency/Au_ani_00019_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Au_ani_00020.jpg",
+        "local_path": "data/raw/authentic/Au_ani_00020.jpg",
+        "label": "authentic",
+        "original_dataset_path": "CASIA2/Au/Au_ani_00020.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00020.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 35346,
+                        "exif_present": false,
+                        "exif": {}
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00020.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 7.00946044921875,
+                        "noise_std": 10.732884798545959,
+                        "noise_max": 116,
+                        "noise_energy": 164.3273468017578,
+                        "evidence_path": "preuves/noise/Au_ani_00020_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00020.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.011515299789607525,
+                        "ela_std": 0.1326962113380432,
+                        "ela_max": 6,
+                        "changed_pixels_percent": 1.4373779296875,
+                        "evidence_path": "preuves/ela/Au_ani_00020_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Au_ani_00020.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.11099663064291,
+                        "spectrum_std": 0.9995177128390136,
+                        "spectrum_max": 16.314559318365905,
+                        "total_frequency_energy": 184406991568896.0,
+                        "low_frequency_ratio": 0.9519324398078313,
+                        "high_frequency_ratio": 0.04806756019216852,
+                        "evidence_path": "preuves/frequency/Au_ani_00020_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 71410,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:15 09:28:48",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 11.791707356770834,
+                        "noise_std": 10.747309858182996,
+                        "noise_max": 104,
+                        "noise_energy": 254.5490264892578,
+                        "evidence_path": "preuves/noise/Tp_D_CND_S_N_txt00028_txt00006_10848_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 2.016228675842285,
+                        "ela_std": 2.0059101581573486,
+                        "ela_max": 35,
+                        "changed_pixels_percent": 95.38065592447916,
+                        "evidence_path": "preuves/ela/Tp_D_CND_S_N_txt00028_txt00006_10848_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CND_S_N_txt00028_txt00006_10848.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.170763963351114,
+                        "spectrum_std": 1.0927344383875124,
+                        "spectrum_max": 15.90658813760723,
+                        "total_frequency_energy": 84197283495936.0,
+                        "low_frequency_ratio": 0.8811116633745644,
+                        "high_frequency_ratio": 0.11888833662543546,
+                        "evidence_path": "preuves/frequency/Tp_D_CND_S_N_txt00028_txt00006_10848_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 43973,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:17 15:48:09",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.663777669270833,
+                        "noise_std": 7.641617594015891,
+                        "noise_max": 112,
+                        "noise_energy": 90.47269439697266,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_B_nat00056_nat00099_11105_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.9507853388786316,
+                        "ela_std": 1.1321083307266235,
+                        "ela_max": 14,
+                        "changed_pixels_percent": 71.405029296875,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_B_nat00056_nat00099_11105_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat00056_nat00099_11105.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.59609089519924,
+                        "spectrum_std": 1.0291585238106038,
+                        "spectrum_max": 15.925763636303605,
+                        "total_frequency_energy": 77053281632255.98,
+                        "low_frequency_ratio": 0.9552896583555778,
+                        "high_frequency_ratio": 0.04471034164442268,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_B_nat00056_nat00099_11105_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "mode": "RGB",
+                        "file_size_bytes": 111051,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:26 11:00:43",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "noise_mean": 7.258352864583333,
+                        "noise_std": 9.004976121189602,
+                        "noise_max": 132,
+                        "noise_energy": 133.7732696533203,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_B_nat10139_nat00059_11949_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.1374164819717407,
+                        "ela_std": 1.302170991897583,
+                        "ela_max": 30,
+                        "changed_pixels_percent": 79.99348958333333,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_B_nat10139_nat00059_11949_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00059_11949.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "spectrum_mean": 8.634312928888166,
+                        "spectrum_std": 0.8260813661171859,
+                        "spectrum_max": 17.337510678054354,
+                        "total_frequency_energy": 1284377159884800.5,
+                        "low_frequency_ratio": 0.9761775589563623,
+                        "high_frequency_ratio": 0.023822441043637316,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_B_nat10139_nat00059_11949_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "mode": "RGB",
+                        "file_size_bytes": 102965,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:26 10:58:41",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "noise_mean": 6.824391276041666,
+                        "noise_std": 9.18923336755365,
+                        "noise_max": 132,
+                        "noise_energy": 131.0143280029297,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_B_nat10139_nat00097_11948_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.1078906059265137,
+                        "ela_std": 1.2895759344100952,
+                        "ela_max": 30,
+                        "changed_pixels_percent": 78.86360677083334,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_B_nat10139_nat00097_11948_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_B_nat10139_nat00097_11948.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "spectrum_mean": 8.614952979497886,
+                        "spectrum_std": 0.8071383280123692,
+                        "spectrum_max": 17.470326067907237,
+                        "total_frequency_energy": 1721067263078400.2,
+                        "low_frequency_ratio": 0.9843556943117993,
+                        "high_frequency_ratio": 0.015644305688200747,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_B_nat10139_nat00097_11948_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 71235,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:17 21:49:06",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 11.97479248046875,
+                        "noise_std": 12.33681055587854,
+                        "noise_max": 118,
+                        "noise_energy": 295.592529296875,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_ani00052_ani00054_11130_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.7837117910385132,
+                        "ela_std": 1.81217622756958,
+                        "ela_max": 31,
+                        "changed_pixels_percent": 93.438720703125,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_ani00052_ani00054_11130_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00052_ani00054_11130.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.30989445700268,
+                        "spectrum_std": 1.0624459938968314,
+                        "spectrum_max": 16.142398529075493,
+                        "total_frequency_energy": 134279326433280.03,
+                        "low_frequency_ratio": 0.8999517658462597,
+                        "high_frequency_ratio": 0.10004823415374028,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_ani00052_ani00054_11130_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 51874,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:17 22:38:02",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 6.3905029296875,
+                        "noise_std": 9.581811423928588,
+                        "noise_max": 115,
+                        "noise_energy": 132.64964294433594,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_ani00057_ani00055_11149_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.3855048418045044,
+                        "ela_std": 1.8161481618881226,
+                        "ela_max": 43,
+                        "changed_pixels_percent": 80.32633463541666,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_ani00057_ani00055_11149_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ani00057_ani00055_11149.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.021492576843004,
+                        "spectrum_std": 0.9529806123922906,
+                        "spectrum_max": 16.022898864724702,
+                        "total_frequency_energy": 104662190161920.0,
+                        "low_frequency_ratio": 0.9488428479302304,
+                        "high_frequency_ratio": 0.05115715206976947,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_ani00057_ani00055_11149_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 54616,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:24 16:33:10",
+                            "XResolution": "300.0",
+                            "YResolution": "300.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 6.715799967447917,
+                        "noise_std": 8.17147541464664,
+                        "noise_max": 133,
+                        "noise_energy": 111.8749771118164,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_art00052_arc00030_11853_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.8292168378829956,
+                        "ela_std": 2.6588850021362305,
+                        "ela_max": 56,
+                        "changed_pixels_percent": 80.35990397135416,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_art00052_arc00030_11853_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_art00052_arc00030_11853.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.932971352938085,
+                        "spectrum_std": 0.9597277044264184,
+                        "spectrum_max": 15.898243925634935,
+                        "total_frequency_energy": 74934007529471.98,
+                        "low_frequency_ratio": 0.93788229810322,
+                        "high_frequency_ratio": 0.062117701896780106,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_art00052_arc00030_11853_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+                        "format": "JPEG",
+                        "width": 256,
+                        "height": 384,
+                        "mode": "RGB",
+                        "file_size_bytes": 45760,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:23 16:07:32",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+                        "width": 256,
+                        "height": 384,
+                        "noise_mean": 4.837565104166667,
+                        "noise_std": 7.128061978819098,
+                        "noise_max": 129,
+                        "noise_energy": 74.2113037109375,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_cha00026_cha00028_11784_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+                        "format": "JPEG",
+                        "width": 256,
+                        "height": 384,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.9810926914215088,
+                        "ela_std": 1.1779625415802002,
+                        "ela_max": 18,
+                        "changed_pixels_percent": 73.10587565104166,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_cha00026_cha00028_11784_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_cha00026_cha00028_11784.jpg",
+                        "width": 256,
+                        "height": 384,
+                        "spectrum_mean": 7.556303214033817,
+                        "spectrum_std": 1.1838092400009272,
+                        "spectrum_max": 16.10060975995499,
+                        "total_frequency_energy": 149612091408384.0,
+                        "low_frequency_ratio": 0.9580819494855781,
+                        "high_frequency_ratio": 0.041918050514421955,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_cha00026_cha00028_11784_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 65908,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:13 14:45:21",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 10.933705647786459,
+                        "noise_std": 10.66434244887172,
+                        "noise_max": 87,
+                        "noise_energy": 233.2741241455078,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_ind00091_ind00091_10647_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.9983893632888794,
+                        "ela_std": 2.0673396587371826,
+                        "ela_max": 25,
+                        "changed_pixels_percent": 94.970703125,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_ind00091_ind00091_10647_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10647.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.015608844074018,
+                        "spectrum_std": 1.1578113323981947,
+                        "spectrum_max": 16.11953032132645,
+                        "total_frequency_energy": 131416116953087.98,
+                        "low_frequency_ratio": 0.9019489355491235,
+                        "high_frequency_ratio": 0.09805106445087663,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_ind00091_ind00091_10647_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 62539,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:13 14:46:46",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 10.863850911458334,
+                        "noise_std": 12.996801434979014,
+                        "noise_max": 126,
+                        "noise_energy": 286.9400939941406,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_ind00091_ind00091_10648_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.7067633867263794,
+                        "ela_std": 1.778680443763733,
+                        "ela_max": 19,
+                        "changed_pixels_percent": 91.52119954427084,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_ind00091_ind00091_10648_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_ind00091_ind00091_10648.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.158263278856376,
+                        "spectrum_std": 1.0630624326445763,
+                        "spectrum_max": 15.781761144851824,
+                        "total_frequency_energy": 87071471370239.98,
+                        "low_frequency_ratio": 0.8263134186709886,
+                        "high_frequency_ratio": 0.17368658132901169,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_ind00091_ind00091_10648_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 47128,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:17 15:04:06",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 5.023661295572917,
+                        "noise_std": 7.334027087943265,
+                        "noise_max": 77,
+                        "noise_energy": 79.0251235961914,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00013_cha00042_11093_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.2232428789138794,
+                        "ela_std": 1.5873430967330933,
+                        "ela_max": 46,
+                        "changed_pixels_percent": 79.04154459635416,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00013_cha00042_11093_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00013_cha00042_11093.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.781842249670863,
+                        "spectrum_std": 0.9327859799105586,
+                        "spectrum_max": 16.1657065486377,
+                        "total_frequency_energy": 124925657677824.02,
+                        "low_frequency_ratio": 0.9752135822497839,
+                        "high_frequency_ratio": 0.024786417750215877,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00013_cha00042_11093_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 49471,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:21 11:32:44",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 6.033253987630208,
+                        "noise_std": 7.472320540950297,
+                        "noise_max": 121,
+                        "noise_energy": 92.23572540283203,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00041_nat10123_11439_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.3905165195465088,
+                        "ela_std": 1.7320419549942017,
+                        "ela_max": 40,
+                        "changed_pixels_percent": 80.3466796875,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00041_nat10123_11439_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00041_nat10123_11439.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.835023091334562,
+                        "spectrum_std": 0.9377877343302953,
+                        "spectrum_max": 16.030117952685174,
+                        "total_frequency_energy": 128533730426879.98,
+                        "low_frequency_ratio": 0.972510720080202,
+                        "high_frequency_ratio": 0.027489279919798205,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00041_nat10123_11439_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 29797,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:12 21:58:42",
+                            "XResolution": "26.0",
+                            "YResolution": "26.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 1.941070556640625,
+                        "noise_std": 5.088826486160855,
+                        "noise_max": 152,
+                        "noise_energy": 29.663909912109375,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00077_nat00077_10574_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.708953857421875,
+                        "ela_std": 1.2324169874191284,
+                        "ela_max": 40,
+                        "changed_pixels_percent": 55.547078450520836,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00077_nat00077_10574_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00077_nat00077_10574.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 7.345230369130623,
+                        "spectrum_std": 0.9881410351918632,
+                        "spectrum_max": 16.019183963504087,
+                        "total_frequency_energy": 135768699568128.0,
+                        "low_frequency_ratio": 0.977899190271506,
+                        "high_frequency_ratio": 0.022100809728494195,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00077_nat00077_10574_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 54552,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:12 22:07:01",
+                            "XResolution": "96.0",
+                            "YResolution": "96.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 9.050079345703125,
+                        "noise_std": 12.582200612420358,
+                        "noise_max": 104,
+                        "noise_energy": 240.2156982421875,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00089_nat00062_10577_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.4766201972961426,
+                        "ela_std": 2.0453808307647705,
+                        "ela_max": 50,
+                        "changed_pixels_percent": 70.8221435546875,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00089_nat00062_10577_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00062_10577.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.399708691468147,
+                        "spectrum_std": 0.7984872709977378,
+                        "spectrum_max": 16.478880637090292,
+                        "total_frequency_energy": 216622482358272.06,
+                        "low_frequency_ratio": 0.9718810292809589,
+                        "high_frequency_ratio": 0.028118970719041004,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00089_nat00062_10577_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 69632,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:12 22:02:26",
+                            "XResolution": "96.0",
+                            "YResolution": "96.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 12.493754069010416,
+                        "noise_std": 13.172031837937842,
+                        "noise_max": 110,
+                        "noise_energy": 329.5963134765625,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00089_nat00089_10576_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.9276597499847412,
+                        "ela_std": 2.136331558227539,
+                        "ela_max": 40,
+                        "changed_pixels_percent": 91.14481608072916,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00089_nat00089_10576_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00089_nat00089_10576.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.551704366652615,
+                        "spectrum_std": 0.8064956708385633,
+                        "spectrum_max": 16.447670512425248,
+                        "total_frequency_energy": 207222356705279.97,
+                        "low_frequency_ratio": 0.9599946554977341,
+                        "high_frequency_ratio": 0.04000534450226613,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00089_nat00089_10576_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 53738,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:12 22:00:56",
+                            "XResolution": "96.0",
+                            "YResolution": "96.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 8.344940185546875,
+                        "noise_std": 9.451873638361674,
+                        "noise_max": 92,
+                        "noise_energy": 158.97593688964844,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat00090_nat00090_10575_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 1.2713181972503662,
+                        "ela_std": 1.4054944515228271,
+                        "ela_max": 20,
+                        "changed_pixels_percent": 77.7801513671875,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat00090_nat00090_10575_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat00090_nat00090_10575.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.187790059869618,
+                        "spectrum_std": 0.7727169032870237,
+                        "spectrum_max": 16.243101428589878,
+                        "total_frequency_energy": 139710705008640.0,
+                        "low_frequency_ratio": 0.9747858618666685,
+                        "high_frequency_ratio": 0.025214138133331676,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat00090_nat00090_10575_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "mode": "RGB",
+                        "file_size_bytes": 94804,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:26 10:57:12",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "noise_mean": 6.680211588541667,
+                        "noise_std": 9.277771041694512,
+                        "noise_max": 132,
+                        "noise_energy": 130.70225524902344,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat10139_nat00095_11947_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.9621766209602356,
+                        "ela_std": 1.2376611232757568,
+                        "ela_max": 30,
+                        "changed_pixels_percent": 70.10188802083334,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat10139_nat00095_11947_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10139_nat00095_11947.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "spectrum_mean": 8.605538867384466,
+                        "spectrum_std": 0.7932933171762302,
+                        "spectrum_max": 17.331743857258832,
+                        "total_frequency_energy": 1251596385177600.0,
+                        "low_frequency_ratio": 0.9808487725667104,
+                        "high_frequency_ratio": 0.019151227433289307,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat10139_nat00095_11947_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "mode": "RGB",
+                        "file_size_bytes": 91395,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:26 18:30:20",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "noise_mean": 5.1381640625,
+                        "noise_std": 9.218247119852387,
+                        "noise_max": 147,
+                        "noise_energy": 111.3768081665039,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_nat10156_ani00024_12016_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+                        "format": "JPEG",
+                        "width": 640,
+                        "height": 480,
+                        "jpeg_quality": 90,
+                        "ela_mean": 0.8390809297561646,
+                        "ela_std": 1.2381970882415771,
+                        "ela_max": 32,
+                        "changed_pixels_percent": 63.662109375,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_nat10156_ani00024_12016_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_nat10156_ani00024_12016.jpg",
+                        "width": 640,
+                        "height": 480,
+                        "spectrum_mean": 8.544391790175132,
+                        "spectrum_std": 0.8802731545582723,
+                        "spectrum_max": 17.564800846337832,
+                        "total_frequency_energy": 2078161105919999.5,
+                        "low_frequency_ratio": 0.9836815241406894,
+                        "high_frequency_ratio": 0.01631847585931074,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_nat10156_ani00024_12016_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+                        "format": "JPEG",
+                        "width": 256,
+                        "height": 384,
+                        "mode": "RGB",
+                        "file_size_bytes": 77104,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:16 11:25:10",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+                        "width": 256,
+                        "height": 384,
+                        "noise_mean": 14.225474039713541,
+                        "noise_std": 13.805142657172697,
+                        "noise_max": 150,
+                        "noise_energy": 392.946044921875,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_pla00042_pla00042_10976_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+                        "format": "JPEG",
+                        "width": 256,
+                        "height": 384,
+                        "jpeg_quality": 90,
+                        "ela_mean": 2.223161458969116,
+                        "ela_std": 2.1195054054260254,
+                        "ela_max": 36,
+                        "changed_pixels_percent": 95.06327311197916,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_pla00042_pla00042_10976_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_pla00042_pla00042_10976.jpg",
+                        "width": 256,
+                        "height": 384,
+                        "spectrum_mean": 8.582619546395652,
+                        "spectrum_std": 0.8742013366369153,
+                        "spectrum_max": 15.97189358040375,
+                        "total_frequency_energy": 92971214635008.02,
+                        "low_frequency_ratio": 0.8895658129095476,
+                        "high_frequency_ratio": 0.11043418709045223,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_pla00042_pla00042_10976_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "image": "Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+        "local_path": "data/raw/manipulated/Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+        "label": "manipulated",
+        "original_dataset_path": "CASIA2/Tp/Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+        "agents": {
+            "metadata": {
+                "status": "success",
+                "result": {
+                    "metadata_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "mode": "RGB",
+                        "file_size_bytes": 79458,
+                        "exif_present": true,
+                        "exif": {
+                            "ResolutionUnit": "2",
+                            "ExifOffset": "164",
+                            "Software": "Adobe Photoshop CS Windows",
+                            "Orientation": "1",
+                            "DateTime": "2009:08:19 17:07:42",
+                            "XResolution": "72.0",
+                            "YResolution": "72.0"
+                        }
+                    }
+                }
+            },
+            "noise": {
+                "status": "success",
+                "result": {
+                    "noise_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "noise_mean": 14.387125651041666,
+                        "noise_std": 14.629792142674402,
+                        "noise_max": 129,
+                        "noise_energy": 421.0201721191406,
+                        "evidence_path": "preuves/noise/Tp_D_CNN_M_N_sec00011_cha00085_11227_noise.png",
+                        "explanation": "Carte de résidus calculée à partir de la différence entre l'image originale et son approximation floutée. Ces mesures décrivent les hautes fréquences locales et ne constituent pas une preuve de manipulation."
+                    }
+                }
+            },
+            "ela": {
+                "status": "success",
+                "result": {
+                    "ela_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+                        "format": "JPEG",
+                        "width": 384,
+                        "height": 256,
+                        "jpeg_quality": 90,
+                        "ela_mean": 2.32865047454834,
+                        "ela_std": 2.364222764968872,
+                        "ela_max": 46,
+                        "changed_pixels_percent": 94.4244384765625,
+                        "evidence_path": "preuves/ela/Tp_D_CNN_M_N_sec00011_cha00085_11227_ela.png",
+                        "explanation": "Carte ELA calculée par comparaison entre l'image originale et une version recompressée en JPEG. Les différences observées constituent des indices à interpréter avec les autres analyses, et non une preuve directe de manipulation."
+                    }
+                }
+            },
+            "frequency": {
+                "status": "success",
+                "result": {
+                    "frequency_result": {
+                        "status": "SUCCESS",
+                        "filename": "Tp_D_CNN_M_N_sec00011_cha00085_11227.jpg",
+                        "width": 384,
+                        "height": 256,
+                        "spectrum_mean": 8.569728337650737,
+                        "spectrum_std": 0.938827828930447,
+                        "spectrum_max": 16.303981431686285,
+                        "total_frequency_energy": 183054303952896.03,
+                        "low_frequency_ratio": 0.9058872464573411,
+                        "high_frequency_ratio": 0.0941127535426587,
+                        "evidence_path": "preuves/frequency/Tp_D_CNN_M_N_sec00011_cha00085_11227_spectrum.png",
+                        "explanation": "Analyse fréquentielle réalisée avec la FFT 2D. Les ratios décrivent la répartition de l'énergie fréquentielle selon un masque radial. Ils ne constituent pas, seuls, une preuve de manipulation."
+                    }
+                }
+            }
+        }
+    }
+]
